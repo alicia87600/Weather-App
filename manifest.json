@@ -1,0 +1,13 @@
+{
+  "name": "Atmos — Live Weather",
+  "short_name": "Atmos",
+  "description": "Real-time weather, forecasts, and air quality.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0d1a",
+  "theme_color": "#7c6bf5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
